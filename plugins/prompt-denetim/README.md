@@ -20,5 +20,5 @@ ajan-pano açıkken masaüstünde sonuç ayrı satırda değil, ajan-pano'nun ba
 - `/prompt-denetim` durum, `/prompt-denetim kapat`, `/prompt-denetim aç`, `/prompt-denetim panel` (bekleyen taslağı yeniden aç).
 - Tek prompt için denetimi atla: promptun başına `~` koy.
 
-## Kurulum (iki makine)
+## Kurulum
 `/plugin install prompt-denetim --marketplace brkozkn999/berk-mods`, sonra Claude yeniden başlatılır.

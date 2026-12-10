@@ -62,5 +62,5 @@ Windows'ta motorun oynatıcısı sessiz kalabildiği için ses PowerShell `Media
 - Yeniden üret: `py -3 kaynak/sprite_derle.py`, kontrol: `py -3 kaynak/onizleme.py` → `kaynak/onizleme.html`.
 - agy brief'leri: `kaynak/BRIEF.md` (durumlar), `kaynak/BRIEF-hop.md` (zıplama, `hop` sheet'i), `kaynak/BRIEF-sevinc.md` (son adım sevinci, `sevinc` sheet'i). agy görsel üretimi 2026-12-10'da HTTP 500 verdiği için şu an yedek kareler kullanılıyor.
 
-## Kurulum (iki makine)
+## Kurulum
 `/plugin install ajan-pano --marketplace brkozkn999/berk-mods`, sonra Claude yeniden başlatılır. prompt-denetim ile birlikte kurulursa tek bant olur.
