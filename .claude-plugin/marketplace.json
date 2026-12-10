@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "berk-mods",
+  "description": "Claude Code modları: ajan-pano ve prompt-denetim.",
+  "owner": { "name": "Berk" },
+  "plugins": [
+    {
+      "name": "ajan-pano",
+      "source": "./plugins/ajan-pano",
+      "description": "Prompt kutusunun üstünde ana sohbet ve alt ajanlar için maskotlar, 5 saatlik ve haftalık kullanım halkaları, plan adım barı ve prompt-denetim mührü.",
+      "category": "development",
+      "tags": ["mods", "status"]
+    },
+    {
+      "name": "prompt-denetim",
+      "source": "./plugins/prompt-denetim",
+      "description": "Promptu Hedef / Elimdekiler / Sınırlar kuralına göre yeşil, sarı, kırmızı değerlendirir; sarıda düzenleme önerir, kırmızıda düzeltmeden göndertmez.",
+      "category": "development",
+      "tags": ["mods", "prompt"]
+    }
+  ]
+}

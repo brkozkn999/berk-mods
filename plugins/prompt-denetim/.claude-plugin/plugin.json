@@ -1,0 +1,6 @@
+{
+  "name": "prompt-denetim",
+  "version": "0.1.0",
+  "description": "Gönderilen promptu Hedef / Elimdekiler / Sınırlar kuralına göre yeşil, sarı, kırmızı diye değerlendirir; sarıda düzenleme önerir, kırmızıda düzeltmeden göndertmez.",
+  "types": "./types/index.d.ts"
+}

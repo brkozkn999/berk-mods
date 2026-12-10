@@ -1,0 +1,6 @@
+{
+  "name": "ajan-pano",
+  "version": "0.1.0",
+  "description": "Prompt kutusunun üstünde ana sohbet ve alt ajanlar için animasyonlu maskotlar, 5 saatlik ve haftalık kullanım halkaları; alt ajana tıklayınca sohbetini açar.",
+  "types": "./types/index.d.ts"
+}
